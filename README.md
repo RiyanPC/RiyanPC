@@ -74,3 +74,43 @@
           <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
           <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
           <img src="
+
+---
+
+### Estadísticas Consolidadas
+
+<div align="center">
+  <table border="0">
+    <tr>
+      <td width="55%" align="center">
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=RiyanPC&theme=radical&hide_border=true" alt="GitHub Streak" width="100%" />
+      </td>
+      <td width="45%" align="center">
+        <img src="https://img.shields.io/github/stars/RiyanPC?style=for-the-badge&label=ESTRELLAS&color=FFD700" /><br><br>
+        <img src="https://img.shields.io/github/followers/RiyanPC?style=for-the-badge&label=SEGUIDORES&color=3178C6" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
+### Actividad Semanal
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RiyanPC&theme=tokyo-night&area=true&hide_border=true" width="100%" />
+</div>
+<div align="center">
+  <p>Github:</p>
+  <a href="https://github.com/RiyanPC">
+    <img src="https://img.shields.io/badge/Ver_Perfil_Completo-GitHub-000000?style=for-the-badge&logo=github" />
+  </a>
+</div>
+
+<div align="center">
+  <br>
+  <img src="https://komarev.com/ghpvc/?username=RiyanPC&color=25a1b7&style=flat-square" alt="Visitor Counter" />
+</div>
+
+<p align="center">
+  <i>"Si puedes soñarlo, puedes lograrlo :3"</i>
+</p>
