@@ -47,8 +47,6 @@
     </td>
   </tr>
 </table>
----
-### Stack Tecnológico
 
 <div align="center">
   <table width="100%">
@@ -108,7 +106,7 @@
     </tbody>
   </table>
 </div>
----
+
 <h2>📊 Estadísticas de GitHub</h2>
 
 <div align="center">
