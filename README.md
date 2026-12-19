@@ -27,7 +27,7 @@
 
 ---
 
-<h2>👨‍💻 Sobre mí</h2>
+<h2>Sobre mí</h2>
 
 <table>
   <tr>
@@ -107,14 +107,14 @@
   </table>
 </div>
 
-<h2>📊 Estadísticas de GitHub</h2>
+<h2>Estadísticas de GitHub</h2>
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=RiyanPC&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" alt="GitHub Stats"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=RiyanPC&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak"/>
 </div>
 
-<h2>📈 Actividad</h2>
+<h2>Actividad</h2>
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=RiyanPC&theme=tokyo-night&area=true&hide_border=true" width="100%" alt="GitHub Activity"/>
